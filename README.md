@@ -9,6 +9,7 @@ I build secure REST APIs, Spring Boot microservices, and reliable backend system
 [![Portfolio](https://img.shields.io/badge/Portfolio-sushantkumar.co.in-16a34a?style=flat-square)](https://www.sushantkumar.co.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sushant%20Kumar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sushant-kumar-05a5342b4/)
 [![Email](https://img.shields.io/badge/Email-sushant843120%40gmail.com-555?style=flat-square)](mailto:sushant843120@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91%209608379492-555?style=flat-square)](tel:+919608379492)
 
 ---
 
@@ -79,6 +80,7 @@ A Spring Boot backend project with independent student and admission services, R
 - **Portfolio:** https://www.sushantkumar.co.in/
 - **LinkedIn:** https://www.linkedin.com/in/sushant-kumar-05a5342b4/
 - **Email:** sushant843120@gmail.com
+- **Phone:** +91 9608379492
 - **Location:** Chennai, India
 
 ---
