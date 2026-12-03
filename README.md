@@ -1,33 +1,16 @@
 # Hi, I'm Sushant Kumar 👋
 
-### Java Backend Developer | 3.1 Years Experience
+### Java Backend Developer | Spring Boot | Microservices | REST APIs
 
-I build secure REST APIs, Spring Boot microservices, and reliable backend systems for enterprise applications.
+I have about three years of Java backend experience building Spring Boot services and REST APIs for accessibility and health insurance applications. My work includes API validation, database persistence, integration with frontend and QA, and defect resolution.
 
-**Core focus:** Java · Spring Boot · REST APIs · Microservices · Spring Security · JPA/Hibernate
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-sushantkumar.co.in-16a34a?style=flat-square)](https://www.sushantkumar.co.in/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sushant%20Kumar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sushant-kumar-05a5342b4/)
-[![Email](https://img.shields.io/badge/Email-sushant843120%40gmail.com-555?style=flat-square)](mailto:sushant843120@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B91%209608379492-555?style=flat-square)](tel:+919608379492)
-
----
-
-## About Me
-
-I'm a Java Backend Developer with 4.5 years of experience building and supporting backend applications across **accessibility SaaS, health insurance, and B2B e-commerce** domains.
-
-My work is centered on hands-on backend engineering: designing REST APIs, implementing Spring Boot services, securing APIs, working with relational databases, writing automated tests, troubleshooting production issues, and modernizing existing applications.
-
-I'm currently targeting **Senior Java Backend roles** where I can contribute through strong implementation, problem solving, code quality, and reliable application delivery.
-
----
+[Portfolio](https://www.sushantkumar.co.in/) · [LinkedIn](https://www.linkedin.com/in/sushant-kumar-05a5342b4/)
 
 ## Core Backend Skills
 
 | Area | Technologies |
 |---|---|
-| **Backend** | Java 8 / 17 / 21, Spring Boot, Spring MVC, REST APIs, Microservices |
+| **Backend** | Core Java (8 / 17 / 21), Spring Framework, Spring Boot, Spring MVC, REST APIs, Microservices |
 | **Persistence** | Spring Data JPA, Hibernate, PostgreSQL, MySQL, Oracle, SQL, Flyway |
 | **Security** | Spring Security, OAuth2, JWT, Keycloak, RBAC |
 | **Testing** | JUnit 5, Mockito, Testcontainers, Postman |
@@ -47,18 +30,33 @@ My professional portfolio presenting experience, backend skills, selected enterp
 
 **Live:** [www.sushantkumar.co.in](https://www.sushantkumar.co.in/)
 
+### [UMS IAM + HRMS Platform](https://github.com/sushantapi/ums-iam-platform)
+
+Public Spring Boot microservices project covering organization-scoped access, roles, session revocation and audit history. The repository has a [guided demo](https://github.com/sushantapi/ums-iam-platform/blob/main/docs/demo-guide.md).
+
+### [ApplyMate AI case study](https://www.sushantkumar.co.in/projects/applymate-ai)
+
+Personal Spring Boot and PostgreSQL project covering resume versioning, application draft approvals and approved-revision tracking during handoff.
+
 ### 🎓 [School Management System ERP – Backend](https://github.com/sushantapi/school-management-system-erp-backend)
 A Spring Boot backend project with independent student and admission services, REST-based service communication, JPA/Hibernate persistence, validation, and MySQL integration.
 
 ---
 
-## Professional Project Experience
+## Employment
 
-**KVAS Accessibility Platform** — multi-tenant accessibility SaaS backend using Java 21, Spring Boot, REST APIs, PostgreSQL, security, messaging, database migrations, and automated testing.
+- **KVAS Technologies / Brahos Vazoo Technologies** · Software Engineer · September 2024 – Present. Java and Spring Boot APIs, assessment business logic, and persistence with Spring Data JPA and Hibernate.
+- **GAVS Technologies Pvt. Ltd.** · Engineer · July 2023 – April 2024. Worked on One ABC Health Insurance for Aditya Birla Capital.
 
-**Aditya Birla Capital – Health Insurance Super App** — Spring Boot microservices and REST APIs for enterprise health-insurance workflows, persistence, integrations, validation, and production support.
+## Professional Upskilling / Technical Learning
 
-**Olam Group – B2B E-commerce Modernization** — Java/Spring backend development and modernization involving REST APIs, Hibernate, Oracle, business logic, testing, and production support.
+**April 2024 – August 2024.** Structured learning in advanced Java and Java 17, Spring Boot and REST API development, microservices architecture, SQL and database concepts, data structures and algorithms, low-level design, and system design fundamentals.
+
+## Professional Projects
+
+- **One ABC Health Insurance** · Employer: GAVS Technologies Pvt. Ltd. · Client/Product: Aditya Birla Capital. Developed Java and Spring Boot microservices and REST APIs for enterprise insurance workflows. Contributed to business logic, third-party integrations, and JPA/Hibernate persistence with MySQL and Oracle.
+- **Olam B2B E-commerce Migration** · Client: Olam Group. Contributed to application migration and backend modernization toward Spring Boot microservices, including REST API integration and Oracle-backed persistence.
+- **Olam B2B E-commerce Development** · Client: Olam Group. Developed Java and Spring backend modules, REST APIs, and business logic. Used Hibernate and Oracle for persistence and supported unit testing and defect resolution.
 
 > Employer and client source code remains private. Public repositories contain only work that is appropriate to share publicly.
 
@@ -71,7 +69,7 @@ A Spring Boot backend project with independent student and admission services, R
 - Authentication, authorization, and API security
 - Relational database persistence and migrations
 - Automated testing and production-quality delivery
-- Strengthening Senior Java Backend interview readiness
+- Strengthening Java backend system design
 
 ---
 
@@ -85,4 +83,4 @@ A Spring Boot backend project with independent student and admission services, R
 
 ---
 
-*Open to Java Backend Developer and Senior Java Backend opportunities.*
+*Open to Java Backend Developer opportunities in Chennai, Bengaluru, and remotely.*
