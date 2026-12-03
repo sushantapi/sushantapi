@@ -1,25 +1,17 @@
 # Hi, I'm Sushant Kumar 👋
 
-### Java Backend Developer | Spring Boot | Microservices | REST APIs
+### Java Backend Developer | Java 8/17/21 | Spring Boot | Microservices | REST APIs
 
-I have about three years of Java backend experience building Spring Boot services and REST APIs for accessibility and health insurance applications. My work includes API validation, database persistence, integration with frontend and QA, and defect resolution.
+Java backend developer building enterprise applications with Spring Framework, Spring Boot, REST APIs, and microservices. Experience includes relational persistence with JPA and Hibernate, legacy application migration, API integration, debugging, testing, and release support.
 
 [Portfolio](https://www.sushantkumar.co.in/) · [LinkedIn](https://www.linkedin.com/in/sushant-kumar-05a5342b4/)
 
-## Core Backend Skills
+## Technical Skills
 
-| Area | Technologies |
-|---|---|
-| **Backend** | Core Java (8 / 17 / 21), Spring Framework, Spring Boot, Spring MVC, REST APIs, Microservices |
-| **Persistence** | Spring Data JPA, Hibernate, PostgreSQL, MySQL, Oracle, SQL, Flyway |
-| **Security** | Spring Security, OAuth2, JWT, Keycloak, RBAC |
-| **Testing** | JUnit 5, Mockito, Testcontainers, Postman |
-| **Messaging & Integration** | RabbitMQ, REST integrations |
-| **Build & Delivery** | Maven, Git, GitHub, Docker |
-
-### Additional Backend Experience
-
-Transactional Outbox · Multi-Tenancy · Eureka · Swagger/OpenAPI · Jsoup · Playwright · Selenium
+- **Languages & frameworks** — Java 7, 8, 17, 21, Multithreading, Spring Framework, Spring Boot, Spring MVC, Spring Web, Spring Cloud
+- **APIs & persistence** — Microservices, REST APIs, JAX-RS, Spring Data JPA, Spring JDBC, Spring DAO, Hibernate
+- **Databases & messaging** — SQL, Oracle, MySQL, PostgreSQL, MongoDB, RabbitMQ
+- **Security, testing & tools** — Spring Security, JWT, JUnit 5, Mockito, Maven, Git and GitHub, Docker, Swagger, Flyway
 
 ---
 
@@ -45,20 +37,51 @@ A Spring Boot backend project with independent student and admission services, R
 
 ## Employment
 
-- **KVAS Technologies / Brahos Vazoo Technologies** · Software Engineer · September 2024 – Present. Java and Spring Boot APIs, assessment business logic, and persistence with Spring Data JPA and Hibernate.
-- **GAVS Technologies Pvt. Ltd.** · Engineer · July 2023 – April 2024. Worked on One ABC Health Insurance for Aditya Birla Capital.
+### KVAS Technologies
+
+**Software Engineer** · Chennai · September 2024 – Present
+
+#### Website Accessibility Assessment Platform
+
+Backend development for website accessibility assessment workflows.
+
+- Developed and maintained Java and Spring Boot REST APIs and business logic for website accessibility assessments.
+- Managed assessment data and workflows in a relational database using Spring Data JPA and Hibernate.
+- Collaborated with frontend and QA on API integration, testing, debugging, and V1 release support.
+
+**Technologies** — Java, Spring Boot, REST APIs, Spring Data JPA, Hibernate, Relational Database
+
+#### Olam B2B E-commerce
+
+**Client** — Olam Group
+
+Backend development and migration of a B2B e-commerce application, including modernization of a legacy Hybris/Spring application.
+
+- Maintained backend components, business logic, and REST APIs using Java 7 and Spring (Spring Web and Spring MVC).
+- Migrated legacy Hybris/Spring components to Java 8 and Spring Boot. Used REST APIs, JAX-RS, and Spring Cloud for service development and integration.
+- Used Spring JDBC, Spring DAO, Hibernate, Oracle, and SQL for persistence. Managed builds with Maven and version control with Git, and used Java multithreading where required.
+
+**Technologies** — Java 7, Java 8, Spring, Spring Web, Spring Boot, Spring MVC, Spring Cloud, Spring JDBC, Spring DAO, Hibernate, REST APIs, JAX-RS, Oracle, SQL, Maven, Git, Multithreading
+
+### GAVS Technologies Pvt. Ltd.
+
+**Engineer** · Chennai · July 2023 – April 2024
+
+#### One ABC Health Insurance
+
+**Client/Product** — Aditya Birla Capital
+
+Backend development for a digital health insurance application.
+
+- Worked on Java and Spring Boot services and REST APIs supporting digital health insurance workflows.
+- Implemented request validation, exception handling, and JSON processing. Used JPA and Hibernate for persistence with MySQL and Oracle.
+- Investigated defects and collaborated with development, QA, and business teams during Agile sprints and releases.
+
+**Technologies** — Java, Spring Boot, REST APIs, JPA, Hibernate, MySQL, Oracle
 
 ## Professional Upskilling / Technical Learning
 
-**April 2024 – August 2024.** Structured learning in advanced Java and Java 17, Spring Boot and REST API development, microservices architecture, SQL and database concepts, data structures and algorithms, low-level design, and system design fundamentals.
-
-## Professional Projects
-
-- **One ABC Health Insurance** · Employer: GAVS Technologies Pvt. Ltd. · Client/Product: Aditya Birla Capital. Developed Java and Spring Boot microservices and REST APIs for enterprise insurance workflows. Contributed to business logic, third-party integrations, and JPA/Hibernate persistence with MySQL and Oracle.
-- **Olam B2B E-commerce Migration** · Client: Olam Group. Contributed to application migration and backend modernization toward Spring Boot microservices, including REST API integration and Oracle-backed persistence.
-- **Olam B2B E-commerce Development** · Client: Olam Group. Developed Java and Spring backend modules, REST APIs, and business logic. Used Hibernate and Oracle for persistence and supported unit testing and defect resolution.
-
-> Employer and client source code remains private. Public repositories contain only work that is appropriate to share publicly.
+**April 2024 – August 2024** · Structured learning in advanced Java and Java 17, Spring Boot, REST API development, microservices architecture, SQL and database fundamentals, data structures and algorithms, low-level design, and system design fundamentals.
 
 ---
 
@@ -77,8 +100,6 @@ A Spring Boot backend project with independent student and admission services, R
 
 - **Portfolio:** https://www.sushantkumar.co.in/
 - **LinkedIn:** https://www.linkedin.com/in/sushant-kumar-05a5342b4/
-- **Email:** sushant843120@gmail.com
-- **Phone:** +91 9608379492
 - **Location:** Chennai, India
 
 ---
