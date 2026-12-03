@@ -1,6 +1,6 @@
 # Hi, I'm Sushant Kumar 👋
 
-### Java Backend Developer | 4.5 Years Experience
+### Java Backend Developer | 3.1 Years Experience
 
 I build secure REST APIs, Spring Boot microservices, and reliable backend systems for enterprise applications.
 
